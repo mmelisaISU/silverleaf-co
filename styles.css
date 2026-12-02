@@ -221,7 +221,7 @@ a {
 }
 
 .stage--spin .stage-slides img {
-  transition: none;
+  display: none;
 }
 
 .stage-slides canvas {
