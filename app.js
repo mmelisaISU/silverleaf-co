@@ -149,7 +149,7 @@ function imageExists(src) {
   });
 }
 
-imageExists("assets/spin/01.jpg").then(async (ready) => {
+imageExists("assets/spin/01.jpg?v=4").then(async (ready) => {
   if (!ready) {
     showPhoto(0);
     startGallery();
@@ -157,7 +157,7 @@ imageExists("assets/spin/01.jpg").then(async (ready) => {
   }
   const frames = [];
   for (let number = 1; number <= SPIN_COUNT; number += 1) {
-    const src = `assets/spin/${String(number).padStart(2, "0")}.jpg`;
+    const src = `assets/spin/${String(number).padStart(2, "0")}.jpg?v=4`;
     if (!(await imageExists(src))) break;
     frames.push(src);
   }
